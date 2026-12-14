@@ -1,3 +1,9 @@
+# this examples runs an excited-state TD-DFT calculation on one of the p680
+# pigments of the photosystem II. The QM regions is defined as usual,
+# one only needs a list of QMATOMS {} END, following the usual ORCA scheme.
+# here we use 30 roots and TDA FALSE for true TD-DFT.
+# It takes about 22 minutes on a AMD Ryzen 9 7950X3D
+
 !QM/SURFF wB97X-D3 Def2-TZVP PAL16 
 %MAXCORE 3000
 %TDDFT 	TDA FALSE
