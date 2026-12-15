@@ -1,0 +1,9 @@
+!SURFF PAL16
+%md
+  Timestep 1_fs
+  Initvel 300_K
+  Thermostat NHC
+  Dump Position Stride 100 Filename "nano_onion_trajectory.xyz"
+  Run 100000
+end
+* molfile 0 1 nano_onion_opt.mol
