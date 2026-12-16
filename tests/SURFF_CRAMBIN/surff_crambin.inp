@@ -1,0 +1,3 @@
+! SURFF L-OPT 
+%GEOM MAXITER 4000 END
+* molfile 0 1 SURFF_shaped_crambin.mol
